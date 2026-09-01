@@ -1,0 +1,14 @@
+Buatlah sebuah halaman HTML yang berisi profil diri Anda dengan mengkombinasikan
+semua topik yang telah dipelajari.
+
+Kriteria Tugas:
+1. Gunakan struktur HTML yang benar (DOCTYPE, html, head, body)
+2. Sertakan judul halaman yang sesuai
+3. Gunakan minimal 3 tingkat heading (h1, h2, h3)
+4. Sertakan paragraf yang memuat informasi tentang diri Anda
+5. Gunakan berbagai format teks (tebal, miring, garis bawah, dll)
+6. Tambahkan gambar diri atau avatar (dengan atribut alt yang sesuai)
+7. Buat daftar (list) tentang hobi atau keahlian Anda
+8. Sertakan link ke media sosial atau website pribadi
+9. (Optional) Gunakan inline style atau internal CSS untuk memperindah tampilan
+10.(Optional) Tambahkan komentar dalam kode untuk menjelaskan bagian penting
