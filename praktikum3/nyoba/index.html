@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Multimedia Pribadi - Dedy Candra. Praktikum 3 Desain dan Pemrograman Web.">
+  <title>Dedy Candra — Portofolio Multimedia</title>
+  
+  <!-- Tipografi Google Fonts: Plus Jakarta Sans yang bersih dan nyaman dibaca -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================
+       NAVIGASI
+       ========================================= -->
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="#beranda" class="brand">
+        <span class="brand-avatar">DC</span>
+        <span class="brand-name">Dedy Candra</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Menu Utama">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link">Beranda</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang</a></li>
+          <li><a href="#multimedia" class="nav-link">Multimedia</a></li>
+          <li><a href="#galeri" class="nav-link">Galeri</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <a href="assets/resume.pdf" download="CV_Dedy_Candra.pdf" class="btn btn-outline btn-sm">
+        Unduh CV
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================
+         HERO SECTION (PROFIL PRIBADI)
+         ========================================= -->
+    <section id="beranda" class="hero-section">
+      <div class="container hero-layout">
+        
+        <div class="hero-text">
+          <div class="hero-badge">
+            👋 Selamat Datang di Web Pribadi Saya
+          </div>
+          <h1 class="hero-title">
+            Halo, saya <span class="highlight">Dedy Candra</span>
+          </h1>
+          <p class="hero-desc">
+            Saya mahasiswa yang sedang mendalami dunia desain antarmuka dan web development. Di halaman ini, saya menyajikan tugas praktikum multimedia yang memadukan berbagai elemen HTML seperti video, audio, embed YouTube, dan dokumen CV.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#multimedia" class="btn btn-primary">Lihat Koleksi Media</a>
+            <a href="#resume-section" class="btn btn-secondary">Baca Resume PDF</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-card">
+              <span class="meta-num">01</span>
+              <span class="meta-txt">Video HTML5</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-num">02</span>
+              <span class="meta-txt">Audio Player</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-num">03</span>
+              <span class="meta-txt">Embed YouTube</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-num">04</span>
+              <span class="meta-txt">Dokumen PDF</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <div class="profile-card">
+            <img 
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&q=80" 
+              alt="Foto Profil Dedy Candra" 
+              class="profile-img"
+            >
+            <div class="profile-info">
+              <h3>Dedy Candra</h3>
+              <p>Mahasiswa Informatika / Desain Web</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================
+         TENTANG SAYA
+         ========================================= -->
+    <section id="tentang" class="section about-section">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-kicker">Sekilas Info</span>
+          <h2 class="section-heading">Tentang Saya & Ketertarikan</h2>
+          <p class="section-lead">
+            Fokus saya saat ini adalah belajar bagaimana menyusun halaman web yang rapi, cepat diakses, dan nyaman digunakan oleh semua orang.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="icon-circle icon-blue">🌐</div>
+            <h3>Struktur HTML Semantik</h3>
+            <p>Memahami penggunaan tag standar HTML5 seperti header, main, section, article, dan pemanfaatan media player bawaan peramban.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="icon-circle icon-indigo">🎨</div>
+            <h3>Styling & Tata Letak CSS</h3>
+            <p>Mengeksplorasi Flexbox, CSS Grid, tipografi yang nyaman, dan perpaduan warna alami tanpa harus bergantung pada framework yang rumit.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="icon-circle icon-amber">📱</div>
+            <h3>Tampilan Responsif</h3>
+            <p>Memastikan halaman tetap tampil proporsional dan mudah dioperasikan baik di layar laptop, tablet, hingga smartphone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         KOLEKSI MULTIMEDIA (TUGAS UTAMA)
+         ========================================= -->
+    <section id="multimedia" class="section media-section">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-kicker">Tugas Praktikum 3</span>
+          <h2 class="section-heading">Koleksi Multimedia</h2>
+          <p class="section-lead">
+            Implementasi 4 jenis media interaktif pada HTML: Video lokal/placeholder, pemutar audio musik latar, video YouTube, dan pratinjau dokumen PDF.
+          </p>
+        </div>
+
+        <div class="media-layout">
+
+          <!-- 1. VIDEO INTRODUKSI -->
+          <article class="card media-box">
+            <div class="card-head">
+              <span class="tag tag-blue">Video HTML5</span>
+              <span class="tag-note">Tag &lt;video&gt;</span>
+            </div>
+            
+            <h3 class="card-title">1. Video Perkenalan Singkat</h3>
+            <p class="card-desc">
+              Video singkat mengenai eksplorasi dan perkenalan saya di dunia web development, diputar menggunakan pemutar native HTML5 lengkap dengan poster cover.
+            </p>
+
+            <div class="video-frame">
+              <video 
+                controls 
+                preload="metadata"
+                poster="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&auto=format&fit=crop&q=80"
+                class="video-player"
+              >
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Browser Anda belum mendukung tag video HTML5.
+              </video>
+            </div>
+
+            <footer class="card-foot">
+              <span class="foot-tip">💡 <strong>Kontrol:</strong> Play, pause, timeline geser, volume, dan layar penuh.</span>
+            </footer>
+          </article>
+
+          <!-- 2. AUDIO MUSIK LATAR -->
+          <article class="card media-box">
+            <div class="card-head">
+              <span class="tag tag-green">Audio Player</span>
+              <span class="tag-note">Tag &lt;audio&gt;</span>
+            </div>
+            
+            <h3 class="card-title">2. Musik Latar Belajar (BGM)</h3>
+            <p class="card-desc">
+              Lagu instrumental santai berlisensi bebas yang dapat diputar secara opsional untuk menemani Anda saat membaca dan menjelajahi halaman ini.
+            </p>
+
+            <div class="audio-widget">
+              <div class="audio-cover-info">
+                <div class="audio-cover">🎧</div>
+                <div class="audio-text">
+                  <div class="audio-title">Lo-Fi Study & Focus Beats</div>
+                  <div class="audio-subtitle">Instrumen Santai • Pemrograman Web</div>
+                </div>
+              </div>
+
+              <!-- Elemen Audio HTML5 Asli dengan Kontrol -->
+              <audio controls preload="none" class="audio-player">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                Browser Anda belum mendukung pemutar audio HTML5.
+              </audio>
+            </div>
+
+            <footer class="card-foot">
+              <span class="foot-tip">💡 <strong>Catatan:</strong> Audio tidak disetel autoplay agar tidak mengagetkan pengunjung.</span>
+            </footer>
+          </article>
+
+          <!-- 3. YOUTUBE EMBED -->
+          <article class="card media-box">
+            <div class="card-head">
+              <span class="tag tag-red">YouTube Video</span>
+              <span class="tag-note">Tag &lt;iframe&gt;</span>
+            </div>
+            
+            <h3 class="card-title">3. Video Inspirasi Keahlian</h3>
+            <p class="card-desc">
+              Video tutorial dan panduan belajar web development dari YouTube yang sering saya tonton sebagai referensi belajar mandiri.
+            </p>
+
+            <div class="youtube-frame">
+              <iframe 
+                src="https://www.youtube-nocookie.com/embed/kUMe1FH4CHE" 
+                title="Panduan Belajar Web Development Modern" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <footer class="card-foot">
+              <span class="foot-tip">🌐 <strong>Topik:</strong> Roadmap dan cara memulai belajar antarmuka web modern.</span>
+            </footer>
+          </article>
+
+          <!-- 4. PDF RESUME / CV EMBED -->
+          <article class="card media-box" id="resume-section">
+            <div class="card-head">
+              <span class="tag tag-amber">Dokumen Resume</span>
+              <span class="tag-note">Tag &lt;object&gt;</span>
+            </div>
+            
+            <h3 class="card-title">4. Curriculum Vitae (PDF)</h3>
+            <p class="card-desc">
+              Pratinjau dokumen Curriculum Vitae yang disematkan langsung di halaman, merangkum data diri, keahlian, dan riwayat belajar.
+            </p>
+
+            <div class="pdf-container">
+              <object 
+                data="assets/resume.pdf" 
+                type="application/pdf" 
+                class="pdf-viewer"
+              >
+                <!-- Fallback iframe -->
+                <iframe src="assets/resume.pdf" title="Resume Dedy Candra" class="pdf-viewer">
+                  <div class="pdf-fallback">
+                    <p>Browser Anda tidak menampilkan pratinjau PDF langsung.</p>
+                    <a href="assets/resume.pdf" class="btn btn-primary btn-sm" target="_blank">Buka Dokumen PDF</a>
+                  </div>
+                </iframe>
+              </object>
+            </div>
+
+            <footer class="card-foot pdf-footer">
+              <span class="foot-tip">📄 Butuh file untuk disimpan?</span>
+              <a href="assets/resume.pdf" download="CV_Dedy_Candra.pdf" class="btn btn-secondary btn-sm">
+                Unduh PDF
+              </a>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         GALERI VISUAL (FIGURE & FIGCAPTION)
+         ========================================= -->
+    <section id="galeri" class="section gallery-section">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-kicker">Galeri Gambar</span>
+          <h2 class="section-heading">Proyek & Aktivitas Belajar</h2>
+          <p class="section-lead">
+            Penggunaan elemen semantik <code>&lt;figure&gt;</code> dan <code>&lt;figcaption&gt;</code> untuk menyajikan dokumentasi visual secara terstruktur.
+          </p>
+        </div>
+
+        <div class="gallery-layout">
+          <figure class="gallery-item">
+            <div class="gallery-thumb">
+              <img 
+                src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=700&auto=format&fit=crop&q=80" 
+                alt="Workspace Laptop dan Catatan Belajar"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="gallery-info">
+              <h4>Setup Belajar & Eksplorasi</h4>
+              <p>Ruang kerja sederhana untuk belajar menyusun struktur HTML dan styling CSS setiap hari.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-thumb">
+              <img 
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=700&auto=format&fit=crop&q=80" 
+                alt="Tampilan Baris Kode di Editor"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="gallery-info">
+              <h4>Kerapian Struktur Kode</h4>
+              <p>Membiasakan diri menulis kode yang bersih, konsisten, dan mudah dipahami rekan satu tim.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-thumb">
+              <img 
+                src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=700&auto=format&fit=crop&q=80" 
+                alt="Desain Tampilan Web Responsif"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="gallery-info">
+              <h4>Desain Antarmuka Sederhana</h4>
+              <p>Menekankan keterbacaan teks dan kenyamanan pengguna di berbagai perangkat.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         KONTAK
+         ========================================= -->
+    <section id="kontak" class="section contact-section">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-header">
+            <span class="section-kicker">Hubungi Saya</span>
+            <h2>Mari Terhubung</h2>
+            <p>
+              Jika ada pertanyaan seputar tugas praktikum ini atau ingin berdiskusi santai mengenai web development, jangan ragu untuk menyapa!
+            </p>
+          </div>
+
+          <div class="contact-cards-wrap">
+            <a href="mailto:dedycandra@example.com" class="contact-card">
+              <span class="contact-emoji">✉️</span>
+              <div>
+                <span class="contact-name">Email</span>
+                <span class="contact-detail">dedycandra@example.com</span>
+              </div>
+            </a>
+
+            <div class="contact-card">
+              <span class="contact-emoji">📍</span>
+              <div>
+                <span class="contact-name">Lokasi</span>
+                <span class="contact-detail">Indonesia</span>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-emoji">💻</span>
+              <div>
+                <span class="contact-name">Status</span>
+                <span class="contact-detail">Mahasiswa Desain Web</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================
+       FOOTER
+       ========================================= -->
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div class="footer-left">
+        <p><strong>Dedy Candra</strong> • Portofolio Multimedia Pribadi</p>
+        <p class="footer-sub">Praktikum 3 — Desain & Pemrograman Web</p>
+      </div>
+      <div class="footer-right">
+        <a href="#beranda" class="back-to-top">Kembali ke Atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

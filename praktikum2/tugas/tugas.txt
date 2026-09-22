@@ -1,0 +1,16 @@
+Tugas: Membuat Halaman Web Company Profile
+Buatlah sebuah halaman HTML company profile untuk sebuah perusahaan teknologi
+dengan mengkombinasikan semua topik yang telah dipelajari.
+
+Kriteria Tugas:
+1. Gunakan struktur HTML yang benar
+2. Sertakan navigasi dengan tautan internal ke berbagai bagian halaman
+3. Tambahkan gambar logo perusahaan dan gambar produk/jasa
+4. Buat tabel untuk menampilkan paket layanan atau harga
+5. Sertakan daftar fitur atau keunggulan perusahaan
+6. Buat formulir kontak untuk menghubungi perusahaan
+7. Gunakan berbagai representasi warna (named, HEX, RGB, HSL)
+8. Terapkan gaya CSS untuk membuat tampilan yang menarik
+9. Pastikan halaman responsive (dapat menyesuaikan dengan berbagai ukuran
+layar)
+10.Tambahkan footer dengan informasi hak cipta dan tautan media sosial

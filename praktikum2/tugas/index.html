@@ -1,50 +1,148 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BLZ</title>
-  </head>
-  <body>
-    <header>
-      <h2>BLZ</h2>
-      <nav>
-        <ul>
-          <li>Beranda</li>
-          <li>Fitur</li>
-          <li>Harga</li>
-          <li>Kontak</li>
-        </ul>
-      </nav>
-    </header>
-    <section id="hero">
-      <div>
-        <h1>Selamat Datang di BLZ</h1>
-        <p>Solusi terbaik untuk kebutuhan Anda.</p>
-        <button>Pelajari Lebih Lanjut</button>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="TechNova – Solusi teknologi terpercaya untuk bisnis Anda. Layanan VPS, Keamanan Jaringan, dan Cloud." />
+  <title>TechNova | Company Profile</title>
+  <link rel="icon" href="assets/favicon1.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header id="top">
+    <nav class="navbar">
+      <div class="nav-brand">
+        <img src="assets/logo1.png" alt="Logo TechNova" class="nav-logo" />
+        <span class="brand-name">TechNova</span>
       </div>
-      <img src="hero-image.jpg" alt="Hero Image" srcset="">
-    </section>
-    <section>
-        <h1>Keunggulan Kami</h1>
-        <div class="row">
-            <div class="card col">
-                <h2>Keunggulan 1</h2>
-                <p>Deskripsi keunggulan 1.</p>
-            </div>
-            <div class="card col">
-                <h2>Keunggulan 2</h2>
-                <p>Deskripsi keunggulan 2.</p>
-            </div>
-            <div class="card col">
-                <h2>Keunggulan 3</h2>
-                <p>Deskripsi keunggulan 3.</p>
-            </div>
+      <ul class="nav-links">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#harga">Harga</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ===== HERO ===== -->
+  <section id="beranda" class="hero">
+    <img src="assets/hero.jpg" alt="Hero Banner" class="hero-img" />
+    <div class="hero-overlay">
+      <h1>Solusi Teknologi <span>Terpercaya</span></h1>
+      <p>Kami hadir untuk mempercepat transformasi digital bisnis Anda dengan layanan terbaik.</p>
+      <a href="#layanan" class="btn-primary">Lihat Layanan</a>
+    </div>
+  </section>
+  <!-- ===== KEUNGGULAN ===== -->
+  <section class="features">
+    <h2>Keunggulan Kami</h2>
+    <ul class="feature-list">
+      <li>✅ Uptime 99.9% dijamin</li>
+      <li>✅ Dukungan teknis 24/7</li>
+      <li>✅ Keamanan data berlapis</li>
+      <li>✅ Infrastruktur cloud modern</li>
+      <li>✅ Harga transparan tanpa biaya tersembunyi</li>
+      <li>✅ Tim berpengalaman lebih dari 10 tahun</li>
+    </ul>
+  </section>
+  <!-- ===== LAYANAN ===== -->
+  <section id="layanan" class="services">
+    <h2>Layanan Kami</h2>
+    <div class="service-cards">
+      <div class="card">
+        <img src="assets/vpsProduct.jpg" alt="VPS Hosting" />
+        <div class="card-body">
+          <h3>VPS Hosting</h3>
+          <p>Server virtual pribadi dengan performa tinggi dan kontrol penuh untuk kebutuhan bisnis Anda.</p>
         </div>
-    </section>
-    <section>
-        <h1>Paket Layanan dan Harga</h1>
-        
-    </section>
-  </body>
+      </div>
+      <div class="card">
+        <img src="assets/network.jpg" alt="Jaringan" />
+        <div class="card-body">
+          <h3>Manajemen Jaringan</h3>
+          <p>Desain dan kelola infrastruktur jaringan perusahaan Anda dengan andal dan efisien.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/security.jpg" alt="Keamanan" />
+        <div class="card-body">
+          <h3>Keamanan Siber</h3>
+          <p>Proteksi menyeluruh dari ancaman siber dengan sistem firewall dan monitoring real-time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== TABEL HARGA ===== -->
+  <section id="harga" class="pricing">
+    <h2>Paket Layanan &amp; Harga</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Paket</th>
+            <th>Spesifikasi</th>
+            <th>Penyimpanan</th>
+            <th>Bandwidth</th>
+            <th>Harga/Bulan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Starter</strong></td>
+            <td>1 vCPU / 1 GB RAM</td>
+            <td>20 GB SSD</td>
+            <td>1 TB</td>
+            <td>Rp 50.000</td>
+          </tr>
+          <tr>
+            <td><strong>Business</strong></td>
+            <td>2 vCPU / 4 GB RAM</td>
+            <td>80 GB SSD</td>
+            <td>3 TB</td>
+            <td>Rp 150.000</td>
+          </tr>
+          <tr>
+            <td><strong>Enterprise</strong></td>
+            <td>8 vCPU / 16 GB RAM</td>
+            <td>500 GB SSD</td>
+            <td>Unlimited</td>
+            <td>Rp 500.000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <!-- ===== FORMULIR KONTAK ===== -->
+  <section id="kontak" class="contact">
+    <h2>Hubungi Kami</h2>
+    <form id="form-kontak" action="#" method="post">
+      <div class="form-group">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="contoh@email.com" required />
+      </div>
+      <div class="form-group">
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pesan Anda..." required></textarea>
+      </div>
+      <button type="submit" class="btn-primary" id="btn-kirim">Kirim Pesan</button>
+    </form>
+  </section>
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 TechNova. Semua hak dilindungi.</p>
+      <div class="social-links">
+        <a href="#" id="link-instagram" aria-label="Instagram">Instagram</a>
+        <a href="#" id="link-twitter" aria-label="Twitter">Twitter</a>
+        <a href="#" id="link-linkedin" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" id="link-github" aria-label="GitHub">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>
