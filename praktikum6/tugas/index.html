@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Politeknik Elektronika Negeri Surabaya</title>
+
+    <link rel="icon" type="image/png" href="assets/Logo_PENS.png" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons 1.11 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .nav-link:hover,
+      .nav-link.active {
+        color: #0d6efd !important;
+      }
+      .hero-carousel .carousel-item {
+        height: 640px;
+        background-position: center;
+        background-size: cover;
+        position: relative;
+      }
+
+      .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(
+          135deg,
+          rgba(3, 46, 76, 0.92) 0%,
+          rgba(16, 39, 65, 0.7) 50%,
+          rgba(4, 24, 42, 0.88) 70%
+        );
+        display: flex;
+        align-items: center;
+      }
+
+      /* tombol navigasi */
+      .carousel-control-prev {
+        opacity: 0 !important;
+        left: 10px;
+        transition: all 0.3s ease;
+      }
+
+      .carousel-control-next {
+        opacity: 0 !important;
+        right: 10px;
+        transition: all 0.3s ease;
+      }
+
+      .carousel:has(.carousel-control-prev:hover, .carousel-control-next:hover)
+        .carousel-control-prev {
+        opacity: 1 !important;
+        left: 0 !important;
+        left: -40px !important;
+      }
+
+      .carousel:has(.carousel-control-prev:hover, .carousel-control-next:hover)
+        .carousel-control-next {
+        opacity: 1 !important;
+        right: 0 !important;
+        right: -40px !important;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Strat Header -->
+    <header class="sticky-top">
+      <nav
+        id="mainNavbar"
+        class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3"
+      >
+        <div class="container">
+          <!-- Logo & Branding Kampus -->
+          <a class="navbar-brand d-flex align-items-center" href="#beranda">
+            <img
+              class="img-fluid"
+              width="60"
+              src="assets/Logo_PENS.png"
+              alt=""
+            />
+          </a>
+
+          <!-- Hamburger Button untuk Tampilan Mobile -->
+          <button
+            class="navbar-toggler border-0 shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarCampusNav"
+            aria-controls="navbarCampusNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Menu Navigasi -->
+          <div class="collapse navbar-collapse" id="navbarCampusNav">
+            <ul
+              class="navbar-nav mx-auto mb-2 mb-lg-0 text-uppercase fw-semibold fs-7"
+            >
+              <li class="nav-item">
+                <a class="nav-link active px-3" href="#beranda">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link px-3" href="#tentang">Tentang Kampus</a>
+              </li>
+              <!-- Dropdown Menu -->
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle px-3"
+                  href="#"
+                  id="jurusan"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Jurusan
+                </a>
+                <ul
+                  class="dropdown-menu border-0 shadow-lg rounded-4 py-2"
+                  aria-labelledby="jurusan"
+                >
+                  <li>
+                    <a class="dropdown-item py-2" href="#dtik"
+                      >Teknik Informatika dan Komputer</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item py-2" href="#dte">Teknik Elektro</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item py-2" href="#dtme"
+                      >Teknik Mekanika dan Energi</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item py-2" href="#dtmk"
+                      >Teknologi Multimedia Kreatif</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link px-3" href="#program-studi">Program Studi</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link px-3" href="#kontak">Kontak</a>
+              </li>
+            </ul>
+
+            <!-- Tombol CTA Pendaftaran Mahasiswa Baru -->
+            <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+              <a
+                href="#kontak"
+                class="btn btn-outline-primary rounded-pill px-3 py-2 fw-semibold"
+              >
+                <i class="bi bi-info-circle me-1"></i> Bantuan
+              </a>
+              <a
+                href="#kontak"
+                class="btn btn-primary rounded-pill px-4 py-2 fw-bold shadow-sm"
+              >
+                <i class="bi bi-pencil-square me-1"></i> Daftar PMB
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- end Header -->
+
+    <main>
+      <!-- Hero -->
+      <section id="beranda" class="hero-section">
+        <div
+          id="heroCarousel"
+          class="carousel slide carousel-fade hero-carousel"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+        >
+          <!-- Indikator Carousel -->
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+
+          <!-- Carousel Slides -->
+          <div class="carousel-inner">
+            <!-- slide 1 -->
+            <div
+              class="carousel-item active"
+              style="background-image: url(&quot;assets/hero1.png&quot;)"
+            >
+              <div class="hero-overlay">
+                <div class="container text-white">
+                  <div class="row">
+                    <div class="col-lg-8">
+                      <span
+                        class="badge joss-badge px-3 py-2 rounded-pill fw-bold mb-3 fs-6 shadow-sm"
+                      >
+                        <i class="bi bi-trophy-fill me-1"></i> Kampus Vokasi
+                        Terbaik #1 di Indonesia &bull; Akreditasi UNGGUL
+                      </span>
+                      <h1 class="display-4 fw-extrabold mb-3">
+                        Mahasiswa PENS Raih Juara 1 KMI Expo XVII 2026, Buktikan
+                        Inovasi dan Semangat Wirausaha Mahasiswa Politeknik
+                      </h1>
+                      <p class="lead text-light mb-4">
+                        Purwokerto, pens.ac.id – Politeknik Elektronika Negeri
+                        Surabaya (PENS) kembali menorehkan prestasi di tingkat
+                        nasional. Delegasi mahasiswa PENS...
+                      </p>
+                      <div class="d-flex flex-wrap gap-3">
+                        <a
+                          href="#tentang"
+                          class="btn btn-warning text-dark btn-lg rounded-pill px-4 fw-bold shadow"
+                        >
+                          <i class="bi bi-compass me-2"></i>Profil Kampus PENS
+                        </a>
+                        <a
+                          href="#program-studi"
+                          class="btn btn-outline-light btn-lg rounded-pill px-4"
+                        >
+                          <i class="bi bi-mortarboard me-2"></i>Pilihan Program
+                          Studi
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div
+              class="carousel-item"
+              style="background-image: url(&quot;assets/hero3.png&quot;)"
+            >
+              <div class="hero-overlay">
+                <div class="container text-white">
+                  <div class="row">
+                    <div class="col-lg-8">
+                      <h2 class="display-4 fw-extrabold mb-3">
+                        Siapkan Lulusan ke Dunia Kerja, UKARNI PENS bersama
+                        Sanggabiz Hadirkan Career Expo and Talkshow 2026
+                      </h2>
+                      <p class="lead text-light mb-4">
+                        Surabaya, pens.ac.id – Berkolaborasi dengan Sanggabiz
+                        selaku Event Organizer, Unit Karir dan Potensi Alumni
+                        (UKARNI) Politeknik Elektronika Negeri...
+                      </p>
+                      <div class="d-flex flex-wrap gap-3">
+                        <a
+                          href="#"
+                          class="btn btn-primary btn-lg rounded-pill px-4 fw-bold shadow"
+                        >
+                          Selengkapnya..
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div
+              class="carousel-item"
+              style="background-image: url(&quot;assets/hero2.png&quot;)"
+            >
+              <div class="hero-overlay">
+                <div class="container text-white">
+                  <div class="row">
+                    <div class="col-lg-8">
+                      <h2 class="display-4 fw-extrabold mb-3">
+                        Mahasiswa PENS Buktikan Talenta Politeknik Mampu Berdaya
+                        Saing Nasional, Raih Juara 1 KRTI 2026
+                      </h2>
+                      <p class="lead text-light mb-4">
+                        IKN, pens.ac.id – Prestasi membanggakan kembali
+                        ditorehkan mahasiswa Politeknik Elektronika Negeri
+                        Surabaya (PENS) di tingkat nasional. Dalam ajang...
+                      </p>
+                      <div class="d-flex flex-wrap gap-3">
+                        <a
+                          href="#"
+                          class="btn btn-primary btn-lg rounded-pill px-4 fw-bold shadow"
+                        >
+                          Selengkapnya..
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Tombol Panah Navigasi  -->
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Sebelumnya</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Selanjutnya</span>
+          </button>
+        </div>
+      </section>
+    
+    <!-- end Hero -->
+
+    <!-- Start Tentang -->
+    <section id="tentang" class="py-5 bg-light">
+      <div class="container py-lg-4">
+        <!-- Section Header -->
+        <div class="text-center mb-5">
+          <span
+            class="badge bg-primary-subtle text-primary text-uppercase px-3 py-2 rounded-pill fw-bold"
+          >
+            Profil Resmi Institusi
+          </span>
+          <h2 class="section-title display-5 fw-bold mt-2">
+            Tentang Politeknik Elektronika Negeri Surabaya
+          </h2>
+          <p class="text-muted lead max-w-75 mx-auto">
+            Mengenal lebih dekat dedikasi PENS sebagai pusat unggulan pendidikan
+            vokasi rekayasa teknologi dan peradaban teknopreneur di Indonesia.
+          </p>
+        </div>
+
+        <div class="row g-5 align-items-center mb-5">
+          <!-- Kolom Gambar Gedung PENS dengan Bootstrap Image Styling -->
+          <div class="col-lg-6">
+            <div class="position-relative">
+              <img
+                src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=80"
+                alt="Gedung Utama Kampus PENS Sukolilo Surabaya"
+                class="img-fluid rounded-4 shadow-lg w-100 object-fit-cover"
+                style="max-height: 480px"
+              />
+
+              <!-- Floating Card Akreditasi UNGGUL & JICA -->
+              <div
+                class="position-absolute bottom-0 start-0 translate-middle-y bg-white p-3 p-md-4 rounded-4 shadow-lg ms-3 ms-md-4 border-start border-warning border-5 d-none d-sm-block"
+                style="max-width: 290px"
+              >
+                <div class="d-flex align-items-center gap-3">
+                  <div class="bg-warning-subtle text-dark p-3 rounded-circle">
+                    <i class="bi bi-patch-check-fill fs-2 text-warning"></i>
+                  </div>
+                  <div>
+                    <h5 class="fw-bold mb-0 text-dark">Akreditasi UNGGUL</h5>
+                    <p class="text-muted small mb-0">
+                      BAN-PT &bull; ASIIN Accredited
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Deskripsi, Sejarah & Accordion Visi-Misi Resmi PENS -->
+          <div class="col-lg-6">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="badge joss-badge px-3 py-1 rounded-pill"
+                >Sejarah EEPIS / PENS Sejak 1988</span
+              >
+            </div>
+            <h3 class="fw-bold text-pens-navy mb-3">
+              Membangun Inovasi Rekayasa, Menumbuhkan Integritas Luhur
+            </h3>
+            <p class="lead text-primary fw-semibold">
+              Didirikan tahun 1988 melalui kerja sama erat Pemerintah Indonesia
+              dan Japan International Cooperation Agency (JICA).
+            </p>
+            <p class="text-secondary">
+              PENS secara konsisten dinobatkan sebagai
+              <strong>Politeknik Nomor 1 di Indonesia</strong> oleh Kementerian
+              Pendidikan, Kebudayaan, Riset, dan Teknologi. Berlokasi di kawasan
+              strategis Sukolilo Surabaya berdampingan dengan ITS, PENS memiliki
+              reputasi internasional dalam riset kecerdasan buatan, otomasi
+              industri, robotika, dan teknologi multimedia.
+            </p>
+
+            <!-- Accordion Visi, Misi & Budaya JOSS PENS -->
+            <div
+              class="accordion shadow-sm rounded-3 mt-4"
+              id="accordionVisiMisiPens"
+            >
+              <!-- Item 1: Visi PENS -->
+              <div class="accordion-item border-0 border-bottom">
+                <h2 class="accordion-header" id="headingVisi">
+                  <button
+                    class="accordion-button fw-bold text-pens-navy bg-white"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseVisi"
+                    aria-expanded="true"
+                    aria-controls="collapseVisi"
+                  >
+                    <i class="bi bi-eye-fill me-2 text-primary"></i> Visi PENS
+                  </button>
+                </h2>
+                <div
+                  id="collapseVisi"
+                  class="accordion-collapse collapse show"
+                  aria-labelledby="headingVisi"
+                  data-bs-parent="#accordionVisiMisiPens"
+                >
+                  <div class="accordion-body text-secondary">
+                    <em
+                      >"Menjadi pusat unggulan pendidikan teknologi rekayasa di
+                      bidang emerging technology dalam skala nasional maupun
+                      internasional, serta menjadi Perguruan Tinggi Teknopreneur
+                      Sains Terapan Berkelas Dunia."</em
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 2: Misi PENS -->
+              <div class="accordion-item border-0 border-bottom">
+                <h2 class="accordion-header" id="headingMisi">
+                  <button
+                    class="accordion-button collapsed fw-bold text-pens-navy bg-white"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseMisi"
+                    aria-expanded="false"
+                    aria-controls="collapseMisi"
+                  >
+                    <i class="bi bi-bullseye me-2 text-success"></i> Misi PENS
+                  </button>
+                </h2>
+                <div
+                  id="collapseMisi"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingMisi"
+                  data-bs-parent="#accordionVisiMisiPens"
+                >
+                  <div class="accordion-body text-secondary">
+                    <ol class="mb-0 ps-3">
+                      <li class="mb-2">
+                        Menyelenggarakan pendidikan dengan menyediakan
+                        lingkungan dan suasana akademik berkualitas untuk
+                        menghasilkan lulusan profesional, berpikiran terbuka,
+                        kreatif, dan berjiwa pemimpin yang siap bersaing global.
+                      </li>
+                      <li class="mb-2">
+                        Berperan aktif dalam pengembangan dan peningkatan sistem
+                        pendidikan vokasi.
+                      </li>
+                      <li class="mb-2">
+                        Melaksanakan penelitian berorientasi penemuan,
+                        pengembangan, kombinasi, atau integrasi teknologi baru
+                        yang membawa kemaslahatan masyarakat.
+                      </li>
+                      <li>
+                        Membangun dan mengimplementasikan nilai-nilai etika
+                        moral akademis dan sosial kemasyarakatan.
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 3: Budaya JOSS PENS -->
+              <div class="accordion-item border-0">
+                <h2 class="accordion-header" id="headingBudaya">
+                  <button
+                    class="accordion-button collapsed fw-bold text-pens-navy bg-white"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseBudaya"
+                    aria-expanded="false"
+                    aria-controls="collapseBudaya"
+                  >
+                    <i class="bi bi-stars me-2 text-warning"></i> Budaya Mutu
+                    PENS: JOSS
+                  </button>
+                </h2>
+                <div
+                  id="collapseBudaya"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingBudaya"
+                  data-bs-parent="#accordionVisiMisiPens"
+                >
+                  <div class="accordion-body text-secondary">
+                    <ul class="list-unstyled mb-0">
+                      <li class="mb-1">
+                        <strong class="text-primary">J - JUJUR:</strong>
+                        Menjunjung tinggi kejujuran moral dan etika akademik
+                        dalam karya rekayasa.
+                      </li>
+                      <li class="mb-1">
+                        <strong class="text-success">O - ORISINIL:</strong>
+                        Mengedepankan karya cipta mandiri, inovasi autentik, dan
+                        integritas ilmiah.
+                      </li>
+                      <li class="mb-1">
+                        <strong class="text-warning">S - SEMANGAT:</strong> Daya
+                        juang tinggi pantang menyerah khas tradisi juara PENS.
+                      </li>
+                      <li>
+                        <strong class="text-info">S - SANTUN:</strong> Rendah
+                        hati, berbudi pekerti luhur, dan berorientasi melayani
+                        bangsa.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Badges Pengakuan Mutu -->
+            <div class="mt-4 pt-2 d-flex flex-wrap gap-2">
+              <span class="badge text-bg-primary py-2 px-3"
+                ><i class="bi bi-patch-check me-1"></i> Politeknik #1
+                Indonesia</span
+              >
+              <span class="badge text-bg-warning text-dark py-2 px-3"
+                ><i class="bi bi-trophy me-1"></i> Tradisi Juara Robotika</span
+              >
+              <span class="badge text-bg-success py-2 px-3"
+                ><i class="bi bi-award me-1"></i> Akreditasi UNGGUL BAN-PT</span
+              >
+              <span class="badge text-bg-secondary py-2 px-3"
+                ><i class="bi bi-globe me-1"></i> JICA Heritage Partner</span
+              >
+            </div>
+          </div>
+        </div>
+    </section>
+    <!-- end Tentang -->
+
+    <!-- Start Prodi -->
+    <section id="program-studi" class="py-5 bg-white">
+      <div class="container py-lg-4">
+        <!-- Section Header -->
+        <div class="text-center mb-5">
+          <span class="badge bg-primary-subtle text-primary text-uppercase px-3 py-2 rounded-pill fw-bold">
+            Departemen &amp; Jenjang Vokasi
+          </span>
+          <h2 class="section-title display-5 fw-bold mt-2">Daftar Program Studi PENS</h2>
+          <p class="text-muted lead max-w-75 mx-auto">
+            Pilihlah jenjang pendidikan vokasi unggulan Diploma 3 (D3), Sarjana Terapan (S.Tr.), hingga Pascasarjana Terapan (S2 &amp; S3) di Politeknik Elektronika Negeri Surabaya.
+          </p>
+        </div>
+
+        <!-- dtik -->
+        <div id="prodi-dtik" class="card border-0 shadow-sm rounded-4 mb-5 overflow-hidden">
+          <div class="card-header bg-primary text-white py-3 px-4 d-flex flex-wrap justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-laptop fs-4 text-warning"></i>
+              <div>
+                <h4 class="fw-bold mb-0 text-white">1. Departemen Teknik Informatika &amp; Komputer (DTIK)</h4>
+              </div>
+            </div>
+            <span class="badge bg-white text-primary fw-bold px-3 py-2 rounded-pill mt-2 mt-sm-0">
+              <i class="bi bi-award me-1"></i> Akreditasi UNGGUL &amp; ASIIN
+            </span>
+          </div>
+          <div class="card-body p-0">
+            <div class="table-responsive">
+              <table class="table table-striped table-hover table-bordered align-middle mb-0">
+                <thead class="table-primary text-primary-emphasis text-center">
+                  <tr>
+                    <th scope="col" style="width: 5%;">No</th>
+                    <th scope="col" style="width: 35%;" class="text-start">Nama Program Studi</th>
+                    <th scope="col" style="width:30%;">Jenjang</th>
+                    <th scope="col" style="width: 30%;">Akreditasi</th>
+                  </tr>
+                </thead>
+                <tbody class="text-center">
+                  <tr>
+                    <th scope="row" class="fw-bold">1</th>
+                    <td class="text-start fw-semibold text-primary">
+                      <i class="bi bi-code-slash me-2 text-primary"></i>D3 Teknik Informatika
+                    </td>
+                    <td><span class="badge text-bg-primary rounded-pill px-3">D3 (Diploma Tiga)</span></td>
+                    <td><span class="badge bg-success"><i class="bi bi-patch-check-fill me-1"></i>UNGGUL</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">2</th>
+                    <td class="text-start fw-semibold text-primary">
+                      <i class="bi bi-cloud-arrow-up me-2 text-primary"></i>S.Tr. Teknik Informatika (Sarjana Terapan)
+                    </td>
+                    <td><span class="badge text-bg-primary rounded-pill px-3">S.Tr. (Sarjana Terapan)</span></td>
+                    <td><span class="badge bg-success"><i class="bi bi-patch-check-fill me-1"></i>UNGGUL (ASIIN)</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">3</th>
+                    <td class="text-start fw-semibold text-primary">
+                      <i class="bi bi-cpu me-2 text-primary"></i>S.Tr. Teknik Komputer
+                    </td>
+                    <td><span class="badge text-bg-primary rounded-pill px-3">S.Tr. (Sarjana Terapan)</span></td>
+                    <td><span class="badge bg-success"><i class="bi bi-patch-check-fill me-1"></i>UNGGUL</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">4</th>
+                    <td class="text-start fw-semibold text-primary">
+                      <i class="bi bi-graph-up-arrow me-2 text-primary"></i>S.Tr. Sains Data Terapan (Applied Data Science)
+                    </td>
+                    <td><span class="badge text-bg-primary rounded-pill px-3">S.Tr. (Sarjana Terapan)</span></td>
+                    <td><span class="badge bg-info text-dark"><i class="bi bi-star-fill me-1"></i>Baik Sekali</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">5</th>
+                    <td class="text-start fw-semibold text-primary">
+                      <i class="bi bi-diagram-3 me-2 text-primary"></i>S.Tr. Rekayasa Komputer (PSDKU Lamongan)
+                    </td>
+                    <td><span class="badge text-bg-secondary rounded-pill px-3">S.Tr. (PSDKU)</span></td>
+                    <td><span class="badge bg-success"><i class="bi bi-patch-check-fill me-1"></i>Terakreditasi</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card-footer bg-light px-4 py-3 d-flex justify-content-between align-items-center flex-wrap">
+            <span class="text-muted small"><i class="bi bi-info-circle me-1"></i> Fasilitas: Laboratorium AI Supercomputing, Cyber Security Operation Center, Cisco Academy, Cloud Lab.</span>
+            <a href="https://it.pens.ac.id" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary fw-semibold rounded-pill mt-2 mt-sm-0">
+              Kunjungi Web DTIK PENS <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- dtme -->
+        <div id="prodi-dte" class="card border-0 shadow-sm rounded-4 mb-5 overflow-hidden">
+          <div class="card-header bg-dark text-white py-3 px-4 d-flex flex-wrap justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-robot fs-4 text-warning"></i>
+              <div>
+                <h4 class="fw-bold mb-0 text-white">2. Departemen Teknik Elektro &amp; Mekanika Energi (DTE &amp; DTME)</h4>
+                <small class="text-secondary">Gaya Tabel: <code>table table-dark table-striped-columns table-hover table-bordered border-secondary align-middle</code></small>
+              </div>
+            </div>
+            <span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill mt-2 mt-sm-0">
+              <i class="bi bi-trophy-fill me-1"></i> Basis Tim Juara Robotika Nasional &amp; Internasional
+            </span>
+          </div>
+
+          <div class="card-body p-0 bg-dark">
+            <!-- Table Responsive Wrapper -->
+            <div class="table-responsive">
+              <table class="table table-dark table-striped-columns table-hover table-bordered border-secondary align-middle mb-0">
+                <thead class="text-center table-secondary text-dark">
+                  <tr>
+                    <th scope="col" style="width: 5%;">No</th>
+                    <th scope="col" style="width: 15%;">Kode Prodi</th>
+                    <th scope="col" style="width: 32%;" class="text-start">Nama Program Studi</th>
+                    <th scope="col" style="width: 15%;">Jenjang</th>
+                    <th scope="col" style="width: 15%;">Akreditasi</th>
+                    <th scope="col" style="width: 18%;">Bidang Unggulan</th>
+                  </tr>
+                </thead>
+                <tbody class="text-center">
+                  <tr>
+                    <th scope="row" class="fw-bold">1</th>
+                    <td><code>D3-EL</code></td>
+                    <td class="text-start fw-semibold text-warning">
+                      <i class="bi bi-lightning-charge me-2"></i>D3 Teknik Elektronika
+                    </td>
+                    <td><span class="badge bg-light text-dark rounded-pill px-3">D3</span></td>
+                    <td><span class="badge bg-warning text-dark"><i class="bi bi-trophy-fill me-1"></i>UNGGUL</span></td>
+                    <td class="text-light">Instrumen Industri &amp; Sirkuit Elektronik</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">2</th>
+                    <td><code>S.Tr.-EL</code></td>
+                    <td class="text-start fw-semibold text-warning">
+                      <i class="bi bi-motherboard me-2"></i>S.Tr. Teknik Elektronika
+                    </td>
+                    <td><span class="badge bg-light text-dark rounded-pill px-3">S.Tr.</span></td>
+                    <td><span class="badge bg-warning text-dark"><i class="bi bi-trophy-fill me-1"></i>UNGGUL</span></td>
+                    <td class="text-light">Microchip Design, VLSI &amp; Otomasi</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">3</th>
+                    <td><code>D3-TT</code></td>
+                    <td class="text-start fw-semibold text-warning">
+                      <i class="bi bi-broadcast-pin me-2"></i>D3 Teknik Telekomunikasi
+                    </td>
+                    <td><span class="badge bg-light text-dark rounded-pill px-3">D3</span></td>
+                    <td><span class="badge bg-warning text-dark"><i class="bi bi-trophy-fill me-1"></i>UNGGUL</span></td>
+                    <td class="text-light">RF &amp; Jaringan Telekomunikasi Nirkabel</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">4</th>
+                    <td><code>S.Tr.-TT</code></td>
+                    <td class="text-start fw-semibold text-warning">
+                      <i class="bi bi-router me-2"></i>S.Tr. Teknik Telekomunikasi
+                    </td>
+                    <td><span class="badge bg-light text-dark rounded-pill px-3">S.Tr.</span></td>
+                    <td><span class="badge bg-warning text-dark"><i class="bi bi-trophy-fill me-1"></i>UNGGUL</span></td>
+                    <td class="text-light">5G/6G, Radar &amp; Komunikasi Satelit</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">5</th>
+                    <td><code>S.Tr.-EI</code></td>
+                    <td class="text-start fw-semibold text-warning">
+                      <i class="bi bi-gear-wide-connected me-2"></i>S.Tr. Teknik Elektro Industri
+                    </td>
+                    <td><span class="badge bg-light text-dark rounded-pill px-3">S.Tr.</span></td>
+                    <td><span class="badge bg-warning text-dark"><i class="bi bi-trophy-fill me-1"></i>UNGGUL</span></td>
+                    <td class="text-light">Power Electronics, SCADA &amp; Motor Drives</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">6</th>
+                    <td><code>S.Tr.-ME</code></td>
+                    <td class="text-start fw-semibold text-warning">
+                      <i class="bi bi-robot me-2"></i>S.Tr. Teknik Mekatronika
+                    </td>
+                    <td><span class="badge bg-light text-dark rounded-pill px-3">S.Tr.</span></td>
+                    <td><span class="badge bg-warning text-dark"><i class="bi bi-trophy-fill me-1"></i>UNGGUL (ASIIN)</span></td>
+                    <td class="text-light">Robotika Otonom, Humanoid &amp; Otomasi Pabrik</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="fw-bold">7</th>
+                    <td><code>S.Tr.-SPE</code></td>
+                    <td class="text-start fw-semibold text-warning">
+                      <i class="bi bi-sun me-2"></i>S.Tr. Sistem Pembangkit Energi (SPE)
+                    </td>
+                    <td><span class="badge bg-light text-dark rounded-pill px-3">S.Tr.</span></td>
+                    <td><span class="badge bg-warning text-dark"><i class="bi bi-trophy-fill me-1"></i>UNGGUL</span></td>
+                    <td class="text-light">Energi Baru Terbarukan (EBT) &amp; Smart Grid</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card-footer bg-dark border-top border-secondary text-light px-4 py-3 d-flex justify-content-between align-items-center flex-wrap">
+            <span class="text-secondary small"><i class="bi bi-check2-all me-1"></i> Fasilitas: Laboratorium Robotika PENS (Pusat Robot EROS &amp; ERSOW), High Voltage Lab, Mekatronika Festo Lab, Lab EBT.</span>
+            <a href="https://ee.pens.ac.id" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-warning fw-semibold rounded-pill mt-2 mt-sm-0">
+              Web Teknik Elektro PENS <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+        <!-- dtmk -->
+        <div id="prodi-dtmk" class="card border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="card-header bg-gradient bg-info text-dark py-3 px-4 d-flex flex-wrap justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-palette-fill fs-4 text-dark"></i>
+              <div>
+                <h4 class="fw-bold mb-0 text-dark">3. Departemen Teknologi Multimedia Kreatif &amp; Pascasarjana Terapan</h4>
+                <small class="text-dark opacity-75">Gaya Tabel: <code>table table-sm table-bordered table-hover align-middle table-group-divider</code> (dengan variasi warna baris kontekstual)</small>
+              </div>
+            </div>
+            <span class="badge bg-dark text-white fw-bold px-3 py-2 rounded-pill mt-2 mt-sm-0">
+              <i class="bi bi-camera-video me-1"></i> Studio Broadcasting, Game Center &amp; Riset Pascasarjana
+            </span>
+          </div>
+
+          <div class="card-body p-0">
+            <!-- Table Responsive Wrapper -->
+            <div class="table-responsive">
+              <table class="table table-sm table-bordered table-hover align-middle mb-0">
+                <thead class="table-light text-center">
+                  <tr>
+                    <th scope="col" style="width: 5%;">No</th>
+                    <th scope="col" style="width: 15%;">Kode Prodi</th>
+                    <th scope="col" style="width: 32%;" class="text-start">Nama Program Studi</th>
+                    <th scope="col" style="width: 15%;">Jenjang</th>
+                    <th scope="col" style="width: 15%;">Akreditasi</th>
+                    <th scope="col" style="width: 18%;">Spesialisasi Unggulan</th>
+                  </tr>
+                </thead>
+                <tbody class="table-group-divider text-center">
+                  <!-- Baris Kontekstual table-info -->
+                  <tr class="table-info">
+                    <th scope="row" class="fw-bold">1</th>
+                    <td><code>D3-MMB</code></td>
+                    <td class="text-start fw-bold">
+                      <i class="bi bi-broadcast me-2"></i>D3 Teknologi Multimedia Broadcasting (MMB)
+                    </td>
+                    <td><span class="badge text-bg-dark rounded-pill px-3">D3</span></td>
+                    <td><span class="badge bg-success">UNGGUL</span></td>
+                    <td><span class="badge bg-primary text-white">Broadcast TV &amp; Live Streaming</span></td>
+                  </tr>
+
+                  <!-- Baris Kontekstual table-warning -->
+                  <tr class="table-warning">
+                    <th scope="row" class="fw-bold">2</th>
+                    <td><code>S.Tr.-TRM</code></td>
+                    <td class="text-start fw-bold">
+                      <i class="bi bi-vr me-2"></i>S.Tr. Teknologi Rekayasa Multimedia (TRM)
+                    </td>
+                    <td><span class="badge text-bg-dark rounded-pill px-3">S.Tr.</span></td>
+                    <td><span class="badge bg-success">UNGGUL</span></td>
+                    <td><span class="badge bg-warning text-dark">AR/VR (XR), 3D Animasi &amp; VFX</span></td>
+                  </tr>
+
+                  <!-- Baris Kontekstual table-success -->
+                  <tr class="table-success">
+                    <th scope="row" class="fw-bold">3</th>
+                    <td><code>S.Tr.-TRG</code></td>
+                    <td class="text-start fw-bold">
+                      <i class="bi bi-controller me-2"></i>S.Tr. Teknologi Rekayasa Game (Game Technology)
+                    </td>
+                    <td><span class="badge text-bg-dark rounded-pill px-3">S.Tr.</span></td>
+                    <td><span class="badge bg-success">UNGGUL</span></td>
+                    <td><span class="badge bg-success text-white">Game Engine, Game AI &amp; Interactive Design</span></td>
+                  </tr>
+
+                  <!-- Baris Kontekstual table-primary -->
+                  <tr class="table-primary">
+                    <th scope="row" class="fw-bold">4</th>
+                    <td><code>S2-TE</code></td>
+                    <td class="text-start fw-bold">
+                      <i class="bi bi-mortarboard-fill me-2"></i>Magister Terapan (S2) Teknik Elektro
+                    </td>
+                    <td><span class="badge text-bg-dark rounded-pill px-3">S2 Terapan</span></td>
+                    <td><span class="badge bg-success">UNGGUL</span></td>
+                    <td><span class="badge bg-primary text-white">Smart Automation &amp; Advanced Power</span></td>
+                  </tr>
+
+                  <!-- Baris Kontekstual table-light -->
+                  <tr class="table-light">
+                    <th scope="row" class="fw-bold">5</th>
+                    <td><code>S2-TIK</code></td>
+                    <td class="text-start fw-bold">
+                      <i class="bi bi-mortarboard-fill me-2"></i>Magister Terapan (S2) Teknik Informatika &amp; Komputer
+                    </td>
+                    <td><span class="badge text-bg-dark rounded-pill px-3">S2 Terapan</span></td>
+                    <td><span class="badge bg-success">UNGGUL</span></td>
+                    <td><span class="badge bg-secondary text-white">Intelligent Systems &amp; Data Engineering</span></td>
+                  </tr>
+
+                  <!-- Baris Kontekstual table-info -->
+                  <tr class="table-info">
+                    <th scope="row" class="fw-bold">6</th>
+                    <td><code>S3-TR</code></td>
+                    <td class="text-start fw-bold">
+                      <i class="bi bi-mortarboard me-2"></i>Doktor Terapan (S3) Rekayasa Teknologi
+                    </td>
+                    <td><span class="badge text-bg-dark rounded-pill px-3">S3 Terapan</span></td>
+                    <td><span class="badge bg-info text-dark">Terakreditasi</span></td>
+                    <td><span class="badge bg-dark text-white">Emerging Technology Applied Research</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card-footer bg-light px-4 py-3 d-flex justify-content-between align-items-center flex-wrap">
+            <span class="text-muted small"><i class="bi bi-award me-1"></i> Laboratorium Penyiaran PENSTV, Studio Motion Capture 3D, Virtual Production Lab, Audio Acoustic Studio.</span>
+            <a href="https://pasca.pens.ac.id" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-info text-dark fw-semibold rounded-pill mt-2 mt-sm-0">
+              Informasi Pascasarjana PENS <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end table -->
+
+    <!-- start galeri  -->
+    <section id="galeri" class="py-5 bg-light">
+      <div class="container py-lg-4">
+        <!-- Section Header -->
+        <div class="text-center mb-5">
+          <span class="badge bg-primary-subtle text-primary text-uppercase px-3 py-2 rounded-pill fw-bold">
+            Fasilitas Laboratorium &amp; Kehidupan Kampus
+          </span>
+          <h2 class="section-title display-5 fw-bold mt-2">Galeri Kehidupan Kampus PENS</h2>
+          <p class="text-muted lead max-w-75 mx-auto">
+            Jelajahi sarana prasarana modern, pusat laboratorium robotika, studio penyiaran terpadu, dan dinamika mahasiswa di kampus Politeknik Elektronika Negeri Surabaya.
+          </p>
+        </div>
+
+        <!-- Gallery Grid Menggunakan Bootstrap Grid & Image Styling -->
+        <div class="row g-4">
+          <!-- Item 1: Gedung Pascasarjana Terapan PENS (12 Lantai Ikonik) -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="gallery-card shadow-sm h-100 bg-white rounded-4 overflow-hidden border">
+              <div class="ratio ratio-16x9">
+                <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80" 
+                     alt="Gedung Pascasarjana Terapan PENS Surabaya" 
+                     class="img-fluid object-fit-cover">
+              </div>
+              <div class="p-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="badge bg-primary-subtle text-primary fw-semibold">Gedung Kampus</span>
+                  <small class="text-muted"><i class="bi bi-geo-alt"></i> Gedung Pascasarjana</small>
+                </div>
+                <h5 class="fw-bold text-pens-navy mb-1">Gedung Pascasarjana Terapan</h5>
+                <p class="text-secondary small mb-0">Gedung 12 lantai modern untuk perkuliahan Magister &amp; Doktor Terapan serta pusat riset industri.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Pusat Laboratorium Robotika PENS (Juara Robot Indonesia) -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="gallery-card shadow-sm h-100 bg-white rounded-4 overflow-hidden border">
+              <div class="ratio ratio-16x9">
+                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80" 
+                     alt="Laboratorium Robotika PENS Robot Soccer EROS" 
+                     class="img-fluid object-fit-cover">
+              </div>
+              <div class="p-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="badge bg-warning-subtle text-dark fw-semibold">Robotika Terpadu</span>
+                  <small class="text-muted"><i class="bi bi-geo-alt"></i> Gedung D4 Lt. 2</small>
+                </div>
+                <h5 class="fw-bold text-pens-navy mb-1">Pusat Robotika PENS (EEPIS Robotics)</h5>
+                <p class="text-secondary small mb-0">Tempat lahirnya robot juara dunia EROS (Humanoid Soccer), ERSOW (Wheeled Robot), dan EILERO.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Laboratorium Artificial Intelligence & Supercomputing -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="gallery-card shadow-sm h-100 bg-white rounded-4 overflow-hidden border">
+              <div class="ratio ratio-16x9">
+                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" 
+                     alt="Pusat Komputasi AI dan Cyber Security PENS" 
+                     class="img-fluid object-fit-cover">
+              </div>
+              <div class="p-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="badge bg-info-subtle text-info-emphasis fw-semibold">Emerging Technology</span>
+                  <small class="text-muted"><i class="bi bi-geo-alt"></i> Gedung D3 Lt. 3</small>
+                </div>
+                <h5 class="fw-bold text-pens-navy mb-1">AI &amp; Cyber Security Lab</h5>
+                <p class="text-secondary small mb-0">Fasilitas workstation GPU berdaya komputasi tinggi untuk Machine Learning dan keamanan siber.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Studio Multimedia Broadcasting & PENSTV -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="gallery-card shadow-sm h-100 bg-white rounded-4 overflow-hidden border">
+              <div class="ratio ratio-16x9">
+                <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" 
+                     alt="Studio Multimedia Broadcasting PENSTV" 
+                     class="img-fluid object-fit-cover">
+              </div>
+              <div class="p-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="badge bg-success-subtle text-success fw-semibold">Media &amp; Penyiaran</span>
+                  <small class="text-muted"><i class="bi bi-geo-alt"></i> Gedung DTMK</small>
+                </div>
+                <h5 class="fw-bold text-pens-navy mb-1">Studio Penyiaran PENSTV</h5>
+                <p class="text-secondary small mb-0">Studio produksi video broadcast TV profesional, ruang audio kedap suara, dan green screen interaktif.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5: Smart Grid & Laboratorium Energi Terbarukan -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="gallery-card shadow-sm h-100 bg-white rounded-4 overflow-hidden border">
+              <div class="ratio ratio-16x9">
+                <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=800&q=80" 
+                     alt="Laboratorium Smart Grid dan Pembangkit Energi PENS" 
+                     class="img-fluid object-fit-cover">
+              </div>
+              <div class="p-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="badge bg-danger-subtle text-danger fw-semibold">Energi Terbarukan</span>
+                  <small class="text-muted"><i class="bi bi-geo-alt"></i> Power System Lab</small>
+                </div>
+                <h5 class="fw-bold text-pens-navy mb-1">Smart Grid &amp; Clean Energy Lab</h5>
+                <p class="text-secondary small mb-0">Simulasi transmisi daya modern, panel fotovoltaik, turbin angin, dan teknologi smart metering.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6: Auditorium & Teater PENS -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="gallery-card shadow-sm h-100 bg-white rounded-4 overflow-hidden border">
+              <div class="ratio ratio-16x9">
+                <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80" 
+                     alt="Auditorium dan Hall Serbaguna PENS" 
+                     class="img-fluid object-fit-cover">
+              </div>
+              <div class="p-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="badge bg-secondary-subtle text-secondary fw-semibold">Convention &amp; Event</span>
+                  <small class="text-muted"><i class="bi bi-geo-alt"></i> Gedung Utama Lt. 6</small>
+                </div>
+                <h5 class="fw-bold text-pens-navy mb-1">Teater &amp; Auditorium PENS</h5>
+                <p class="text-secondary small mb-0">Pusat konferensi internasional, wisuda, pameran produk inovasi, dan simposium sains terapan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tombol Tambahan Galeri -->
+        <div class="text-center mt-5">
+          <a href="https://www.pens.ac.id/fasilitas/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-lg rounded-pill px-4 shadow-sm">
+            <i class="bi bi-camera me-2"></i>Jelajahi Fasilitas Lengkap di pens.ac.id
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- end galeri -->
+    </main>
+
+    <!-- footer -->
+    <footer id="kontak" class="text-white pt-5 pb-4 border-top border-secondary">
+      <div class="container">
+        <div class="row g-4 mb-5">
+          <!-- Kolom 1: Profil PENS Singkat & Media Sosial -->
+          <div class="col-lg-4 col-md-6">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Logotype_PENS_Surabaya.png" 
+                   alt="Logo PENS" 
+                   style="height: 44px; filter: brightness(0) invert(1);"
+                   onerror="this.style.display='none'">
+              <div>
+                <span class="fs-5 fw-bold text-white d-block lh-1">POLITEKNIK ELEKTRONIKA</span>
+                <span class="fs-6 fw-bold text-warning lh-1">NEGERI SURABAYA</span>
+              </div>
+            </div>
+            <p class="text-secondary small mb-3">
+              Perguruan tinggi vokasi terkemuka di Indonesia yang berkomitmen mencetak teknopreneur sains terapan berstandar global melalui semangat Jujur, Orisinil, Semangat, dan Santun (JOSS).
+            </p>
+            <div class="mb-3">
+              <span class="badge joss-badge px-2 py-1 rounded-pill small">#TraditionOfExcellence &bull; #KampusParaJuara</span>
+            </div>
+            <h6 class="text-uppercase text-light fw-bold mb-3 fs-7">Media Sosial Resmi PENS</h6>
+            <div class="d-flex gap-2">
+              <a href="https://www.facebook.com/penseepis" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook PENS"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com/penseepis/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram PENS"><i class="bi bi-instagram"></i></a>
+              <a href="https://www.youtube.com/@PENSTV" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="YouTube PENSTV"><i class="bi bi-youtube"></i></a>
+              <a href="https://id.linkedin.com/school/pens-eepis/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn PENS"><i class="bi bi-linkedin"></i></a>
+              <a href="https://twitter.com/penseepis" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Twitter / X PENS"><i class="bi bi-twitter-x"></i></a>
+            </div>
+          </div>
+
+          <!-- Kolom 2: Tautan Kilas Layanan Kampus PENS -->
+          <div class="col-lg-2 col-md-6 col-6">
+            <h5 class="text-white fw-bold mb-3">Layanan PENS</h5>
+            <ul class="list-unstyled text-secondary small d-flex flex-column gap-2 mb-0">
+              <li><a href="https://www.pens.ac.id" target="_blank" rel="noopener noreferrer"><i class="bi bi-chevron-right text-warning me-1"></i>Web Utama PENS</a></li>
+              <li><a href="https://pmb.pens.ac.id" target="_blank" rel="noopener noreferrer"><i class="bi bi-chevron-right text-warning me-1"></i>Portal PMB PENS</a></li>
+              <li><a href="https://ethol.pens.ac.id" target="_blank" rel="noopener noreferrer"><i class="bi bi-chevron-right text-warning me-1"></i>ETHOL (E-Learning)</a></li>
+              <li><a href="https://mis.pens.ac.id" target="_blank" rel="noopener noreferrer"><i class="bi bi-chevron-right text-warning me-1"></i>SIAKAD / MIS PENS</a></li>
+              <li><a href="https://perpustakaan.pens.ac.id" target="_blank" rel="noopener noreferrer"><i class="bi bi-chevron-right text-warning me-1"></i>Perpustakaan PENS</a></li>
+              <li><a href="https://ejurnal.pens.ac.id" target="_blank" rel="noopener noreferrer"><i class="bi bi-chevron-right text-warning me-1"></i>E-Journal PENS</a></li>
+            </ul>
+          </div>
+
+          <!-- Kolom 3: Informasi Kontak Lengkap PENS Sukolilo -->
+          <div class="col-lg-3 col-md-6 col-6">
+            <h5 class="text-white fw-bold mb-3">Kontak Resmi</h5>
+            <ul class="list-unstyled text-secondary small d-flex flex-column gap-3 mb-0">
+              <li class="d-flex align-items-start gap-2">
+                <i class="bi bi-geo-alt-fill text-warning mt-1 fs-6"></i>
+                <span>Kampus PENS, Jl. Raya ITS, Sukolilo, Surabaya 60111, Jawa Timur, Indonesia</span>
+              </li>
+              <li class="d-flex align-items-center gap-2">
+                <i class="bi bi-telephone-fill text-warning fs-6"></i>
+                <span>(031) 594 7280 / 594 6114</span>
+              </li>
+              <li class="d-flex align-items-center gap-2">
+                <i class="bi bi-whatsapp text-success fs-6"></i>
+                <span>+62 811-3330-7280 (Humas PENS)</span>
+              </li>
+              <li class="d-flex align-items-center gap-2">
+                <i class="bi bi-envelope-fill text-warning fs-6"></i>
+                <span>humas@pens.ac.id / pens@pens.ac.id</span>
+              </li>
+              <li class="d-flex align-items-center gap-2">
+                <i class="bi bi-clock-fill text-warning fs-6"></i>
+                <span>Senin - Jumat: 07.30 - 16.30 WIB</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kolom 4: Formulir Pertanyaan & Aspirasi Mahasiswa / Publik -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-white fw-bold mb-3">Kirim Pesan / Tanya Admisi</h5>
+            <form onsubmit="event.preventDefault(); alert('Terima kasih! Pesan Anda telah diteruskan ke Unit Layanan Terpadu (ULT) Politeknik Elektronika Negeri Surabaya.');">
+              <div class="mb-2">
+                <input type="text" class="form-control form-control-sm bg-dark text-white border-secondary" placeholder="Nama Lengkap" required>
+              </div>
+              <div class="mb-2">
+                <input type="email" class="form-control form-control-sm bg-dark text-white border-secondary" placeholder="Alamat Email" required>
+              </div>
+              <div class="mb-2">
+                <textarea class="form-control form-control-sm bg-dark text-white border-secondary" rows="2" placeholder="Pertanyaan seputar prodi / pendaftaran PMB..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-warning text-dark btn-sm w-100 fw-bold rounded-pill">
+                <i class="bi bi-send me-1"></i> Kirim Pesan ke PENS
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <hr class="border-secondary my-4">
+
+        <!-- Baris Bawah: Hak Cipta & Tautan Regulasi -->
+        <div class="row align-items-center text-center text-md-start small text-secondary">
+          <div class="col-md-7 mb-2 mb-md-0">
+            &copy; 2026 <strong>Politeknik Elektronika Negeri Surabaya (PENS)</strong>. All Rights Reserved. Tradisi Keunggulan Sains Terapan.
+          </div>
+          <div class="col-md-5 text-md-end">
+            <a href="https://www.pens.ac.id" target="_blank" rel="noopener noreferrer" class="text-secondary me-3">pens.ac.id</a>
+            <a href="#" class="text-secondary me-3">Kebijakan Privasi</a>
+            <a href="#" class="text-secondary">Peta Situs</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,240 @@
+/* ========================================================
+   Custom Styling - Politeknik Elektronika Negeri Surabaya (PENS)
+   Identitas Brand PENS: Deep Navy (#002B49), Royal Blue (#0d6efd),
+   Vibrant Yellow/Gold (#FFC107, #F59E0B), dan Clean Light Slate.
+   ======================================================== */
+
+:root {
+  --pens-navy: #002b49;
+  --pens-navy-dark: #001b2e;
+  --pens-blue: #0d47a1;
+  --pens-royal: #0d6efd;
+  --pens-cyan: #00a8cc;
+  --pens-yellow: #ffc107;
+  --pens-gold: #f59e0b;
+  --pens-gray-bg: #f8fafc;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: #334155;
+  background-color: var(--pens-gray-bg);
+  scroll-behavior: smooth;
+}
+
+/* Custom PENS Brand Accents */
+.bg-pens-navy {
+  background-color: var(--pens-navy) !important;
+}
+
+.text-pens-navy {
+  color: var(--pens-navy) !important;
+}
+
+.text-pens-yellow {
+  color: var(--pens-yellow) !important;
+}
+
+.border-pens-navy {
+  border-color: var(--pens-navy) !important;
+}
+
+.border-pens-yellow {
+  border-color: var(--pens-yellow) !important;
+}
+
+/* Top bar */
+.top-bar-pens {
+  background: linear-gradient(90deg, #001f35 0%, #002b49 50%, #083c66 100%);
+}
+
+/* Navbar polish */
+.navbar {
+  transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  box-shadow: 0 4px 20px rgba(0, 43, 73, 0.1);
+}
+
+.nav-link {
+  font-weight: 600;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: #0d6efd !important;
+}
+
+.navbar-brand-logo {
+  max-height: 48px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Carousel Hero Enhancements */
+.hero-carousel .carousel-item {
+  height: 620px;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 43, 73, 0.92) 0%, rgba(13, 37, 63, 0.78) 50%, rgba(2, 22, 38, 0.88) 100%);
+  display: flex;
+  align-items: center;
+}
+
+/* Section Headings */
+.section-title {
+  position: relative;
+  display: inline-block;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--pens-navy);
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -10px;
+  width: 70px;
+  height: 4px;
+  background: linear-gradient(90deg, #ffc107, #0d6efd);
+  border-radius: 2px;
+}
+
+.section-title.text-start::after {
+  left: 0;
+  transform: none;
+}
+
+/* Stat Cards */
+.stat-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  border-radius: 1rem;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0, 43, 73, 0.12) !important;
+  border-color: rgba(13, 110, 253, 0.3) !important;
+}
+
+/* JOSS Badge Tagline */
+.joss-badge {
+  background: linear-gradient(135deg, #ffc107 0%, #f59e0b 100%);
+  color: #002b49;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* Gallery Hover effect */
+.gallery-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.85rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(0, 43, 73, 0.12) !important;
+}
+
+.gallery-card img {
+  transition: transform 0.5s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 43, 73, 0.9) 0%, rgba(0, 43, 73, 0.2) 60%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.25rem;
+}
+
+.gallery-card:hover .gallery-overlay {
+  opacity: 1;
+}
+
+/* Table Card Enhancements */
+.table-wrapper-card {
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.table th, .table td {
+  vertical-align: middle;
+}
+
+/* Footer Styling */
+footer {
+  background-color: var(--pens-navy-dark) !important;
+}
+
+footer a {
+  text-decoration: none;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+footer a:hover {
+  color: #ffc107 !important;
+  padding-left: 4px;
+}
+
+.social-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.social-icon-btn:hover {
+  background: #ffc107;
+  color: #002b49;
+  transform: translateY(-3px);
+}
+
+/* Scroll To Top Button */
+#backToTopBtn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 999;
+  display: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: #002b49;
+  border: 2px solid #ffc107;
+  color: #ffc107;
+}
+
+#backToTopBtn:hover {
+  background-color: #ffc107;
+  color: #002b49;
+}

@@ -1,0 +1,310 @@
+# PROMPT UI/UX — SISTEM MANAJEMEN PERPUSTAKAAN BERBASIS WEB PENS
+
+## 1. Peran dan Tujuan
+
+Bertindaklah sebagai **UI/UX Designer, Web Application Designer, dan UX Researcher** yang berpengalaman dalam merancang aplikasi web modern, profesional, responsif, dan mudah digunakan.
+
+Saya sedang mengerjakan tugas nomor 29 dengan judul **“Sistem Manajemen Perpustakaan Berbasis Web”**. Saya membutuhkan referensi desain, inspirasi visual, struktur halaman, alur penggunaan, serta rekomendasi komponen UI/UX untuk membantu proses perancangan website menggunakan Figma.
+
+Website ini ditujukan untuk lingkungan pendidikan, khususnya perguruan tinggi seperti Politeknik Elektronika Negeri Surabaya (PENS). Desain harus memiliki identitas visual yang terinspirasi dari logo PENS, tetapi tetap sesuai dengan kebutuhan sistem perpustakaan modern.
+
+Jangan hanya memberikan penjelasan teori. Berikan rekomendasi yang konkret, terstruktur, dan dapat langsung diterapkan ke desain Figma.
+
+## 2. Konsep dan Identitas Visual
+
+Gunakan konsep desain **modern academic library**, yaitu perpaduan antara identitas institusi pendidikan, katalog buku digital, dan dashboard manajemen yang profesional.
+
+Gunakan kombinasi warna yang terinspirasi dari logo PENS berikut:
+
+- **PENS Blue — #14487A:** warna utama untuk navigasi, sidebar, header, tombol utama, dan elemen identitas website.
+- **PENS Yellow — #F3C903:** warna aksen untuk tombol penting, indikator menu aktif, ikon, dan highlight.
+- **Deep Navy — #172554:** warna pendukung untuk sidebar Admin atau teks dengan penekanan tinggi.
+- **Light Blue — #EAF2F8:** latar kartu informasi dan area pendukung.
+- **Light Gray — #F5F7FA:** latar utama halaman untuk menjaga tampilan tetap bersih.
+- **White — #FFFFFF:** latar kartu, formulir, tabel, dan area konten.
+- **Dark Gray — #334155:** warna teks utama dan informasi sekunder yang membutuhkan kontras jelas.
+
+Kode warna tersebut merupakan palet usulan yang terinspirasi dari logo, bukan klaim kode warna resmi PENS.
+
+### Aturan penggunaan warna
+
+1. Gunakan biru sebagai warna identitas utama.
+2. Gunakan kuning sebagai aksen, bukan sebagai warna latar untuk seluruh halaman.
+3. Gunakan teks biru tua pada tombol kuning agar tulisan mudah dibaca.
+4. Gunakan latar putih atau abu-abu sangat muda untuk area konten.
+5. Terapkan warna secara konsisten pada halaman User dan Admin.
+6. Jangan membuat tampilan terlalu ramai, penuh gradien, atau dipenuhi warna mencolok.
+7. Pastikan warna teks, tombol, ikon, dan status mudah dibaca serta memiliki kontras yang memadai.
+8. Jika tersedia file logo PENS sebagai sumber, gunakan logo asli tersebut tanpa mengubah bentuk atau proporsinya.
+
+## 3. Konteks dan Ruang Lingkup Aplikasi
+
+Website memiliki dua jenis pengguna utama.
+
+### A. User / Anggota Perpustakaan
+
+User membutuhkan sistem yang mudah digunakan untuk menemukan buku dan memantau aktivitas peminjaman.
+
+Fitur utama:
+
+- Pencarian buku.
+- Melihat katalog dan detail buku.
+- Melihat ketersediaan atau status buku.
+- Memantau status peminjaman.
+- Melihat tanggal peminjaman dan batas pengembalian.
+- Melihat riwayat peminjaman.
+- Melihat informasi denda apabila terdapat keterlambatan.
+
+### B. Admin Perpustakaan
+
+Admin bertugas mengelola data dan aktivitas perpustakaan.
+
+Fitur utama:
+
+- Dashboard statistik perpustakaan.
+- Manajemen buku.
+- Manajemen anggota.
+- Manajemen peminjaman dan pengembalian.
+- Laporan peminjaman.
+- Manajemen denda.
+
+Jangan mencampurkan seluruh fitur Admin dengan navigasi User. Setiap peran harus memiliki antarmuka, navigasi, dan hak akses yang sesuai.
+
+## 4. Referensi Halaman yang Harus Dirancang
+
+### A. Halaman User
+
+Rancang referensi untuk halaman berikut.
+
+**1. Login**
+- Formulir email atau nomor anggota dan kata sandi.
+- Tombol masuk.
+- Validasi input dan pesan kesalahan.
+- Identitas visual PENS Library.
+
+**2. Beranda User**
+- Navbar berisi logo, Beranda, Katalog Buku, Peminjaman Saya, Riwayat, dan profil.
+- Sapaan kepada pengguna.
+- Kolom pencarian buku yang mudah ditemukan.
+- Kategori buku.
+- Buku rekomendasi atau buku populer.
+- Ringkasan peminjaman aktif dan pengingat tenggat pengembalian.
+
+**3. Katalog Buku**
+- Tampilan grid kartu buku dengan sampul.
+- Judul, penulis, kategori, dan ketersediaan buku.
+- Pencarian berdasarkan judul atau penulis.
+- Filter kategori dan status ketersediaan.
+- Pengurutan hasil pencarian.
+- Pagination atau pemuatan hasil berikutnya jika diperlukan.
+- Tampilan ketika buku tidak ditemukan.
+
+**4. Detail Buku**
+- Sampul buku.
+- Judul, penulis, penerbit, tahun terbit, ISBN jika tersedia, dan deskripsi.
+- Informasi jumlah eksemplar atau status ketersediaan.
+- Tombol pengajuan peminjaman jika memenuhi ketentuan.
+- Pesan yang jelas jika buku tidak tersedia.
+
+**5. Peminjaman Saya**
+- Daftar buku yang sedang dipinjam.
+- Tanggal peminjaman.
+- Batas pengembalian.
+- Status peminjaman.
+- Informasi keterlambatan jika ada.
+- Pengingat buku yang harus segera dikembalikan.
+
+**6. Riwayat Peminjaman**
+- Daftar transaksi peminjaman terdahulu.
+- Judul dan sampul buku.
+- Tanggal pinjam dan tanggal kembali.
+- Status transaksi.
+- Informasi denda jika relevan.
+
+### B. Halaman Admin
+
+**1. Dashboard Admin**
+- Sidebar navigasi.
+- Ringkasan jumlah koleksi buku.
+- Jumlah anggota.
+- Jumlah buku yang sedang dipinjam.
+- Jumlah peminjaman yang terlambat.
+- Grafik aktivitas peminjaman.
+- Daftar transaksi atau tugas yang membutuhkan perhatian Admin.
+- Tombol aksi cepat.
+
+**2. Manajemen Buku**
+- Tabel data buku.
+- Kolom ID atau ISBN, judul, penulis, kategori, stok, dan status.
+- Fitur pencarian dan filter.
+- Tombol Tambah Buku.
+- Aksi Lihat Detail, Edit, dan Hapus.
+- Formulir tambah dan edit buku.
+- Dialog konfirmasi sebelum menghapus data.
+
+**3. Manajemen Anggota**
+- Daftar anggota.
+- Nomor anggota, nama, email, dan status keanggotaan.
+- Pencarian serta filter.
+- Detail anggota dan riwayat peminjaman.
+- Formulir tambah atau edit anggota.
+
+**4. Manajemen Peminjaman dan Pengembalian**
+- Daftar pengajuan peminjaman.
+- Daftar peminjaman aktif.
+- Daftar transaksi yang terlambat.
+- Data pengembalian.
+- Informasi anggota, buku, tanggal pinjam, dan tenggat.
+- Aksi untuk memproses transaksi sesuai hak akses Admin.
+- Status yang mudah dibedakan.
+
+**5. Laporan Peminjaman**
+- Ringkasan transaksi peminjaman.
+- Filter berdasarkan tanggal atau periode.
+- Statistik buku yang sering dipinjam.
+- Ringkasan pengembalian dan keterlambatan.
+- Tabel laporan.
+- Rekomendasi ekspor PDF atau Excel jika sesuai kebutuhan tugas.
+
+**6. Manajemen Denda**
+- Daftar transaksi yang menghasilkan denda.
+- Nama anggota dan buku terkait.
+- Informasi keterlambatan.
+- Nominal denda.
+- Status pembayaran.
+- Aksi untuk memperbarui status pembayaran sesuai aturan perpustakaan.
+
+## 5. Arah Gaya UI yang Diinginkan
+
+Gunakan karakter visual berikut:
+
+- Modern, minimalis, profesional, dan terstruktur.
+- Memiliki identitas biru-kuning yang konsisten.
+- Banyak menggunakan latar terang dan ruang kosong yang cukup.
+- Kartu dengan sudut membulat secara wajar, sekitar 8–14 px.
+- Tipografi yang mudah dibaca, seperti Inter atau Plus Jakarta Sans.
+- Ikon sederhana dengan gaya visual konsisten.
+- Tombol utama yang mudah dikenali.
+- Formulir yang jelas dan tidak terlalu padat.
+- Tabel Admin yang rapi dan mudah dipindai.
+- Grafik sederhana yang benar-benar membantu pemahaman data.
+- Desain responsif untuk desktop, tablet, dan ponsel.
+
+Untuk halaman User, prioritaskan pencarian dan kemudahan menemukan buku. Untuk Admin, prioritaskan keterbacaan data, efisiensi kerja, dan informasi yang membutuhkan tindakan.
+
+Hindari penggunaan terlalu banyak kartu dekoratif, animasi berlebihan, grafik yang tidak diperlukan, atau elemen visual yang mengganggu tugas pengguna.
+
+## 6. Perilaku dan Prinsip UX
+
+Berikan rekomendasi untuk memastikan setiap halaman mudah digunakan.
+
+Perhatikan aspek berikut:
+
+- Navigasi yang konsisten antara halaman.
+- Hierarki visual yang jelas.
+- Pencarian dan filter yang mudah ditemukan.
+- Formulir dengan label dan validasi yang jelas.
+- Konfirmasi sebelum tindakan berisiko seperti menghapus buku.
+- Pesan sukses, kesalahan, dan peringatan yang informatif.
+- Status peminjaman yang tidak hanya dibedakan melalui warna, tetapi juga melalui label teks.
+- Tampilan kosong ketika belum ada transaksi.
+- Tampilan hasil pencarian kosong.
+- Kondisi loading dan kegagalan memuat data.
+- Desain yang mudah digunakan dengan keyboard.
+- Kontras teks dan ukuran target klik yang nyaman.
+
+Tentukan juga alur pengguna berikut:
+
+1. User mencari buku → membuka detail → memeriksa ketersediaan → mengajukan peminjaman → memantau status.
+2. User membuka Peminjaman Saya → memeriksa batas pengembalian → melihat status pengembalian atau denda.
+3. Admin membuka dashboard → mengelola buku atau anggota → memproses peminjaman dan pengembalian → mengelola denda → melihat laporan.
+
+Jangan menganggap pengajuan peminjaman pasti langsung disetujui. Bedakan status pengajuan, persetujuan, peminjaman aktif, pengembalian, dan keterlambatan apabila alur bisnis memerlukannya.
+
+## 7. Referensi dan Analisis Produk Sejenis
+
+Carilah referensi dari produk atau desain yang relevan, seperti:
+
+- Sistem manajemen perpustakaan berbasis web.
+- Portal katalog perpustakaan universitas.
+- Dashboard administrasi perpustakaan.
+- Dashboard manajemen data dengan tabel dan filter.
+- UI katalog buku digital.
+- Design system untuk dashboard modern.
+- Panduan aksesibilitas dan desain formulir.
+
+Prioritaskan dokumentasi desain, studi kasus UX, dokumentasi produk, serta contoh produk nyata yang dapat diperiksa.
+
+Jika melakukan pencarian web, sertakan URL sumber dan jelaskan secara spesifik apa yang bisa dipelajari dari masing-masing referensi, misalnya tata letak, navigasi, kartu buku, tabel Admin, atau visualisasi statistik.
+
+Jangan hanya mengumpulkan gambar. Analisis mengapa desain tersebut efektif dan bagaimana idenya dapat diadaptasi untuk kebutuhan aplikasi ini tanpa menyalin mentah-mentah desain atau identitas merek pihak lain.
+
+Bedakan dengan jelas antara fakta yang berasal dari sumber, interpretasi desain, dan rekomendasi pribadi.
+
+## 8. Format Hasil yang Saya Inginkan
+
+Susun hasil dalam urutan berikut.
+
+**Bagian 1 — Konsep Produk**
+- Tujuan utama aplikasi.
+- Target pengguna.
+- Masalah pengguna yang diselesaikan.
+- Rekomendasi identitas visual dan gaya desain.
+
+**Bagian 2 — Referensi Visual**
+- Contoh produk atau desain sejenis.
+- URL sumber.
+- Kekuatan dan kelemahan masing-masing referensi.
+- Elemen visual yang dapat diadaptasi.
+
+**Bagian 3 — Sitemap**
+- Struktur navigasi User.
+- Struktur navigasi Admin.
+- Hubungan antarhalaman.
+
+**Bagian 4 — User Flow**
+- Alur pencarian dan peminjaman buku.
+- Alur pemantauan status dan riwayat.
+- Alur kerja Admin dari pengelolaan data hingga pelaporan.
+
+**Bagian 5 — Spesifikasi Setiap Halaman**
+Untuk setiap halaman, uraikan:
+- Tujuan halaman.
+- Komponen utama.
+- Susunan layout dari atas ke bawah.
+- Tombol dan aksi.
+- Informasi yang ditampilkan.
+- Kondisi normal, kosong, berhasil, dan gagal yang relevan.
+
+**Bagian 6 — Design System**
+- Palet warna beserta kode HEX.
+- Peran setiap warna.
+- Tipografi dan hierarki ukuran teks.
+- Spacing.
+- Border radius.
+- Gaya tombol, input, tabel, kartu, ikon, badge, dan modal.
+- Aturan konsistensi komponen untuk User dan Admin.
+
+**Bagian 7 — Prioritas Pembuatan di Figma**
+Berikan daftar halaman berdasarkan prioritas pengerjaan. Jelaskan halaman mana yang perlu dirancang terlebih dahulu agar prototype dapat menunjukkan alur utama dengan baik.
+
+**Bagian 8 — Evaluasi UX**
+Berikan checklist untuk menilai konsistensi warna, keterbacaan, navigasi, responsivitas, aksesibilitas, dan kemudahan menyelesaikan tugas.
+
+## 9. Batasan dan Ketentuan
+
+- Jangan mengarang fitur yang tidak berhubungan dengan kebutuhan utama perpustakaan.
+- Jangan menetapkan durasi peminjaman, batas maksimal buku, tarif denda, atau aturan pembayaran tanpa sumber atau ketentuan tugas yang jelas.
+- Jika suatu aturan belum diketahui, tandai sebagai asumsi yang perlu dikonfirmasi.
+- Bedakan fitur wajib dari fitur tambahan.
+- Hindari memberikan rekomendasi yang hanya bersifat umum tanpa menjelaskan penerapannya.
+- Jika sumber referensi yang tersedia terbatas, sampaikan keterbatasan tersebut secara terbuka.
+- Pastikan rekomendasi dapat digunakan oleh mahasiswa untuk membuat UI/UX di Figma, bukan hanya oleh developer untuk menulis kode.
+
+## Instruksi Akhir
+
+Mulailah dengan menganalisis kebutuhan User dan Admin. Selanjutnya, berikan referensi desain yang relevan dan susun rekomendasi UI/UX secara bertahap.
+
+Prioritaskan hasil yang konkret, realistis, konsisten, dan dapat langsung diterjemahkan menjadi wireframe serta high-fidelity prototype di Figma.
+
+**Nama konsep sementara: PENS Library — Sistem Manajemen Perpustakaan Berbasis Web.**
